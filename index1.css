@@ -1,0 +1,85 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+header{
+    position: fixed;
+    width: 100%;
+    /* background-color: aliceblue; */
+    height: 80px;
+    display: flex;
+    align-content: center;
+    justify-content: space-between;
+    /* position: relative; */
+}
+.links{
+    margin: 0px 10px;
+    font-size: 23px;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+#a{
+    margin-top: 30px;
+   font-family: "Bonheur Royale", cursive;
+}
+.links:hover{
+    color: red;
+    text-decoration:underline;
+}
+#home{
+    display: flex;
+}
+#home-section{
+    height: 600px;
+    width: 50%;
+    position: relative;   
+}
+
+ #home-text{
+    margin: 200px 30px;
+    font-size: 23px;
+}  
+.home-section:hover #boy{
+transform: translateX(+40px);
+
+
+}
+/* .home-section:hover #shape{
+transform: translateX(-20px)
+}  */
+ #shape{
+    position: absolute;
+    
+}
+#boy{
+    position: absolute;
+    
+}
+h1{
+    /* font-family: "Babylonica", cursive; */
+     font-family: "Tangerine", cursive; 
+     font-size: 80px;
+     font-weight:bolder;
+}
+p{
+    font-family: "Bilbo", cursive; 
+     /* font-family: "Italianno", cursive; */
+  font-weight: 400;
+    font-size: 35px;
+}
+h2{
+    font-size: 40px;
+    font-family: "Explora", serif;
+    font-weight: 300px;
+}
+#about{
+    display: flex;
+}
+.about-section{
+    width: 50%;
+    height: 600px;
+}
+
+

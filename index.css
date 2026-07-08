@@ -1,0 +1,210 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+header{
+    position: fixed;
+    width: 100%;
+    /* background-color: aliceblue; */
+    height: 80px;
+    display: flex;
+    align-content: center;
+    justify-content: space-between;
+    /* position: relative; */
+    z-index: 4;
+}
+.links{
+    margin: 0px 10px;
+    font-size: 23px;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+#a{
+    margin-top: 30px;
+   font-family: "Bonheur Royale", cursive;
+}
+.links:hover{
+    color: red;
+    text-decoration:underline;
+}
+#home{
+    display: flex;
+}
+#home-section{
+    height: 530px;
+    width: 50%;
+    position: relative;  
+    margin-left: 60px; 
+}
+
+ #home-text{
+    margin: 100px 30px;
+    font-size: 23px;
+} 
+.dwnld{
+    background-color: black;
+    color: white;
+    padding: 12px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 20px;
+} 
+.home-section:hover #boy{
+transform: translateX(+40px);
+transition: transform 0.4s ease-in-out;
+}
+.home-section:hover #shape{
+transform: translateX(-20px);
+transition: transform 0.4s ease-in-out;
+}  
+ #shape{
+    position: absolute;
+    
+}
+#boy{
+    position: absolute;
+    
+}
+h1{
+    /* font-family: "Babylonica", cursive; */
+     font-family: "Tangerine", cursive; 
+     font-size: 80px;
+     font-weight:bolder;
+}
+p{
+    font-family: "Bilbo", cursive; 
+     /* font-family: "Italianno", cursive; */
+    font-weight: 400;
+    font-size: 35px;
+}
+h2{
+    font-size: 40px;
+    font-family: "Explora", serif;
+    font-weight: 300px;
+}
+#about{
+    display: flex;
+}
+/* .about-1{
+    width: 30%;
+} */
+.about-section{
+    width: 50%;
+    height: 600px;
+}
+.information{
+    font-size: 30px;
+    line-height: 35px;
+    font-family: "Italianno", cursive;
+}
+
+#skill{
+    display: flex; 
+}
+.skills{
+    width: 50%;
+    height: 450px;
+}
+
+#skill-section{
+    align-items: center;
+    justify-items: center;
+}
+#skill-content{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin: 40px;
+    align-items: center;
+    gap: 20px;
+    /* width: 50%; */
+}
+
+
+.bar{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    padding: 20px 0px;
+}
+.base-bar{
+    height: 0.8em;
+    width: 100%;
+    background-color: black;
+    border-radius: 0.5rem;
+    position: absolute;
+    bottom: 0;
+}
+#html-bar{
+    width: 70%;
+    background-color: brown;
+}
+#js-bar{
+    width: 30%;
+    background-color: brown;
+}
+#react-bar{
+    width: 20%;
+    background-color: brown;
+}
+#css-bar{
+    width: 60%;
+    background-color: brown;
+}
+#progress-bar{
+    width: 150%;
+    margin-left: 50px;
+    margin-top: 30px;
+}
+#skill-img{
+    /* align-items: center;
+    justify-content: center; */
+   margin-left: 150px;
+}
+.contact-section{
+    align-items: center;
+    justify-items: center;
+}
+.icon-collection{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    /* align-content: center; */
+    /* justify-content:space-evenly; */
+}
+
+.icon{
+    font-size: 40px;
+    margin-top: 30px;
+    /* align-content: center;
+    justify-content: space-between; */
+    
+}
+.icon :hover{
+    color: red;
+}
+.copyright{
+    text-align: center;
+    margin-top: 30px;
+}
+ #icon-up{
+    position: relative;
+    left: 1400px;
+    bottom: 60px;
+
+ }
+ .up-arrow{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: bisque;
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    font-size: 25px;
+ }
+ html{
+    scroll-behavior: smooth;
+ }
